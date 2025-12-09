@@ -1,0 +1,44 @@
+.nav {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 25px 0;
+  z-index: 10;
+}
+
+.nav-container {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.logo span {
+  font-size: 12px;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+}
+
+.nav-links li {
+  font-size: 15px;
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+.nav-links li:hover {
+  opacity: 1;
+}
